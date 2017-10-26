@@ -39,5 +39,5 @@ xhgui源项目已经很久不更新了。我在基于xhgui搭建PHP监控平台�
 9. 很多小Tips等待有心人去发现；
 
 ### 五. 常见问题
-1. 如国数据显示不全，显示的信息都是空，请排查PHP扩展程序，tideways和xhprof并不支持所有操作系统和所有PHP版本；
+1. 如果数据显示不全，内存和执行等信息都是空，请排查PHP扩展程序，tideways和xhprof并不支持所有操作系统和所有PHP版本；
 2. 如果mongoDB中的数据是空，请检查mongoDB的配置，header.php文件的引入是否规范；
